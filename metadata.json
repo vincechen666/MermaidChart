@@ -1,0 +1,5 @@
+{
+  "name": "Mermaid AI Studio",
+  "description": "An advanced Mermaid diagram editor and visualizer powered by Gemini AI. Create flowcharts, sequence diagrams, and more with intelligent code generation and real-time rendering.",
+  "requestFramePermissions": []
+}
