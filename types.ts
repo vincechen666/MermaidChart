@@ -4,8 +4,3 @@ export interface MermaidExample {
   code: string;
   icon: string;
 }
-
-export interface GenerationState {
-  isGenerating: boolean;
-  error: string | null;
-}
